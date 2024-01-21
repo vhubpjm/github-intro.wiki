@@ -23,3 +23,5 @@ to create the `email link`
 [email id](mailto: email id)
 
 ```
+
+[[/images/path/to/image.ext|ALT TEXT]]
