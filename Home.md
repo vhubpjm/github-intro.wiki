@@ -17,4 +17,9 @@ org-mode
 mark down
 creole
 ```
+to create the `email link`
+**syntax is** 
+```
+[email id](mailto: email id)
 
+```
