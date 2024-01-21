@@ -1,5 +1,20 @@
 # In this particular file, I am just practicing using github wiki page 
 ## Language used : MARKDOWN
+to add table of contents;
+
+#Table Of Contents
+
+1 [class details](#class-details)
+
+2 [Languages](#languages)
+
+3 [Email](#email)
+
+4 [Image](#image)
+
+
+
+## **Class Details**
 
 | class subject number | lecture room | 
 --- | --- 
@@ -11,18 +26,30 @@
 
 room numbers are tentative, `may subject to change`
 
+## **Languages**
+
 github uses various markup languages
 ```
 org-mode
 mark down
 creole
 ```
+## **Email**
+
 to create the `email link`
 **syntax is** 
 ```
 [email id](mailto: email id)
 
 ```
+## **Image**
 
+>the below picture is example of my photography skills 😛 
 
-![image](https://github.com/vhubpjm/github-intro/assets/157256260/bf6d72d0-f369-463b-b909-3bd07683cd5d)
+<a href="https://github.com/vhubpjm/github-intro/assets/157256260/405966aa-c158-4a6b-bf68-993a8e95918f  "><img src="https://github.com/vhubpjm/github-intro/assets/157256260/405966aa-c158-4a6b-bf68-993a8e95918f" width="250" ></a>
+
+this is the code to resize the picture
+```
+<a href=" enter URL here "><img src=" enter URL here" width="100" ></a>
+```
+
