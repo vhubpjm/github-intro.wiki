@@ -1,9 +1,7 @@
-# welcome to the github wiki using markdown
-sdfsijfbk,jdsnvkjdbkjfsbz,v
-shfdsbdfkjsf nkjsf kjds vkajf v
-## part of course practice
-mvf,jd v,jvslb.ksafn;ksv
-jfdv j f v,c lsbfbh v
-### lets dig into it
-jdbgkv,cxv;vblsmvudgug
-fdhdgdvidhfudgdbvkjhiudhvidu
+| class subject number | lecture room | 
+--- | --- 
+| **MSE 402** | *JD3504* | 
+| **MSE _515_** | ~~JD3520~~ | 
+| ***MSE 600*** | JD2502 | 
+
+> room numbers are tentative, ***may subject to change*** 
