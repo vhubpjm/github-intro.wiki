@@ -57,7 +57,7 @@ link to a youtube video
 
 
 <div align="left">
-            <a href="https://www.youtube.com/watch?v=loymMZN291E&t=182s">
-                        <img src="https://img.youtube.com/vi/loymMZN291E/o.jpg" style="width:100%;">
+            <a href="https://www.youtube.com/watch?v=loymMZN291E">
+                        <img src="https://img.youtube.com/vi/loymMZN291E/0.jpg" style="width:2000%;">
             </a>
 </div>
