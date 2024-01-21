@@ -1,4 +1,4 @@
-# In this particular file, I am just trying various formatting syntaxes 
+# In this particular file, I am just practicing using github wiki page 
 ## Language used : MARKDOWN
 
 | class subject number | lecture room | 
@@ -25,4 +25,4 @@ to create the `email link`
 ```
 
 
-
+![image](https://github.com/vhubpjm/github-intro/assets/157256260/bf6d72d0-f369-463b-b909-3bd07683cd5d)
