@@ -24,4 +24,5 @@ to create the `email link`
 
 ```
 
-[[/images/path/to/image.ext|ALT TEXT]]
+
+
